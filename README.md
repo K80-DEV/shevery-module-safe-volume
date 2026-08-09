@@ -6,7 +6,7 @@ This module automatically disables Android Safe Volume restrictions and CSD (Cum
 
 **Requires Shevery:** [HmnDev-Tech/Shevery](https://github.com/HmnDev-Tech/shevery)
 
-**Latest Release:** **Latest Release:** https://github.com/K80KatRose/shevery-module-safe-volume/releases/latest
+**Latest Release:** https://github.com/K80KatRose/shevery-module-safe-volume/releases/latest
 
 ## Features
 
