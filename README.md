@@ -4,7 +4,9 @@ A boot-time volume policy override module for Shevery.
 
 This module automatically disables Android Safe Volume restrictions and CSD (Cumulative Sound Dose) warnings after boot.
 
-**Requires Shevery:** https://github.com/HmnDev-Tech/shevery
+**Requires Shevery:** [HmnDev-Tech/Shevery](https://github.com/HmnDev-Tech/shevery)
+
+**Latest Release:** https://github.com/K80KatRose/shevery-module-safe-volume/releases/latest
 
 ## Features
 
