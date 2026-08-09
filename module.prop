@@ -1,0 +1,6 @@
+id=safe.volume.override
+name=Safe Volume Override
+version=1.0
+versionCode=1
+author=K80
+description=Automatically disables Android safe volume limits and CSD warnings on boot.
